@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://clevermetrics.dev/honto-scanner/">
+<title>Moved to Honto</title>
+<script>
+(function () {
+  var sub = location.pathname.replace(/^\/scanwise-site\/?/, '').replace(/^(privacy|terms)\.html$/, '$1');
+  var dest = 'https://clevermetrics.dev/honto-scanner/' + sub + location.search + location.hash;
+  var link = document.querySelector('link[rel="canonical"]');
+  if (link) link.href = dest;
+  location.replace(dest);
+})();
+</script>
+</head><body><p>Moved to <a href="https://clevermetrics.dev/honto-scanner/">https://clevermetrics.dev/honto-scanner/</a>.</p></body></html>
